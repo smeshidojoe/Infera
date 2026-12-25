@@ -1,0 +1,32 @@
+{
+  "package": "Personal Autocomplete Agent Kit",
+  "prepared_on": "2026-12-17",
+  "file_count": 25,
+  "files": [
+    ".gitignore",
+    ".pi/APPEND_SYSTEM.md",
+    "AGENTS.md",
+    "README.md",
+    "docs/APPLE_KEYBOARD_RESEARCH.md",
+    "docs/ARCHITECTURE.md",
+    "docs/CURRENT_STATE.md",
+    "docs/MASTER_BACKLOG.md",
+    "docs/OPEN_DECISIONS.md",
+    "docs/PREDICTION_ENGINE.md",
+    "docs/PRIVACY_SECURITY.md",
+    "docs/PRODUCT_VISION.md",
+    "docs/REQUIREMENTS.md",
+    "docs/ROADMAP.md",
+    "docs/TEST_STRATEGY.md",
+    "docs/UX_SPEC.md",
+    "docs/WINDOWS_INPUT_RESEARCH.md",
+    "docs/agent-roles/PREDICTION_RESEARCHER.md",
+    "docs/agent-roles/PRIVACY_REVIEWER.md",
+    "docs/agent-roles/WINDOWS_INPUT_AUDITOR.md",
+    "docs/decisions/ADR-0001-INPUT-ARCHITECTURE.md",
+    "prompts/FIRST_SESSION_PROMPT.md",
+    "prompts/IMPLEMENT_FEATURE_PROMPT.md",
+    "prompts/TECHNICAL_SPIKE_PROMPT.md",
+    "templates/HANDOFF.md"
+  ]
+}

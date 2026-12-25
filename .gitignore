@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Build output
+dist/
+build/
+*.spec
+*.egg-info/
+
+# Native build output
+out/
+cmake-build-*/
+.vs/
+*.pdb
+*.ilk
+*.obj
+*.dll
+*.exe
+
+# Local application data and user text models
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+local_data/
+user_data/
+logs/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
